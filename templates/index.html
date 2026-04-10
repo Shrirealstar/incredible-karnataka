@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible Karnataka</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+    <div class="top-bar">
+        <h1>Incredible Karnataka</h1>
+        
+        <div class="search-container">
+            <input
+                type="text"
+                id="search-box"
+                placeholder="Search places, food, shops..."
+                autocomplete="off"
+            />
+            <div id="search-results"></div>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="restaurant">Restaurants</button>
+            <button class="filter-btn" data-category="shop">Shops</button>
+            <button class="filter-btn" data-category="hidden">Hidden Gems</button>
+            <button class="filter-btn" data-category="stay">Stays</button>
+            <button class="filter-btn" data-category="trip">Trip</button>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="info-panel" class="hidden">
+        <button class="close-btn" onclick="document.getElementById('info-panel').classList.add('hidden')">×</button>
+        <h2 id="place-name">Select a Place</h2>
+        <p id="place-category"></p>
+        <hr>
+        <div id="place-description">
+            Click a marker or search for a place to see AI-powered details.
+        </div>
+        <button id="direction-btn" class="primary-btn">Get Directions</button>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>

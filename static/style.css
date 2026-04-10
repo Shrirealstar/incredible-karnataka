@@ -1,0 +1,213 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    background: #ff6600;
+    color: white;
+    padding: 15px 20px;
+}
+
+.top-bar h1 {
+    margin: 0 0 10px 0;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-btn {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filter-btn.active {
+    background: black;
+    color: white;
+}
+
+#map {
+    flex: 1;
+    width: 100%;
+    min-height: 600px;
+}
+
+#info-panel {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+.search-container {
+    position: relative;
+    width: 320px;
+    margin-bottom: 12px;
+}
+
+#search-box {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#search-box:focus {
+    border-color: #ff6600;
+}
+
+#search-results {
+    position: absolute;
+    top: 45px;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    max-height: 250px;
+    overflow-y: auto;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.search-item {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.search-item:last-child {
+    border-bottom: none;
+}
+
+.search-item:hover {
+    background: #f5f5f5;
+}
+
+#distance-filter {
+    margin-left: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.search-container {
+    position: relative;
+    width: 320px;
+    z-index: 2000;
+}
+
+#search-results {
+    position: absolute;
+    top: 45px;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-height: 250px;
+    overflow-y: auto;
+    display: none;
+    z-index: 99999;
+}
+
+.search-item {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.search-item:hover {
+    background: #f5f5f5;
+}
+
+/* Ensure search results are visible over the map */
+.search-container {
+    position: relative;
+    z-index: 2000;
+}
+
+#search-results {
+    position: absolute;
+    top: 45px;
+    width: 100%;
+    background: white;
+    color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+}
+
+/* Side Panel Styling */
+#info-panel {
+    position: fixed;
+    left: 20px; /* Moved to left for better UX */
+    top: 100px;
+    width: 320px;
+    max-height: 70vh;
+    background: white;
+    z-index: 3000;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+    overflow-y: auto;
+    transition: all 0.3s ease;
+}
+
+#info-panel.hidden {
+    display: none;
+}
+
+.close-btn {
+    float: right;
+    border: none;
+    background: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.primary-btn {
+    width: 100%;
+    background: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#place-description {
+    line-height: 1.6;
+    color: #333;
+    margin-top: 10px;
+}
