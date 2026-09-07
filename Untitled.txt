@@ -1,0 +1,1850 @@
+
+MinimizeMaximizeClose
+
+
+
+
+
+
+
+Unable to load more chats
+Try again later
+View all chats
+-, Shrishaila P
+Work
+-,
+Copilot Chat (Basic)
+
+
+Upgrade
+
+Auto
+
+
+You said:
+avaScript & Node js for V&V Automation Testing Program Duration: 7 days. Contents: • Introduction to JavaScript o Introduction to JavaScript o Features of JavaScript o Evolution of JavaScript o Developing software in JavaScript • Setting up JavaScript Development Environment o Installing Node.js o Choosing and Setting up an IDE (Visual Studio Code, Sublime Text) o Introduction to NPM (Node Package Manager) o Using the Terminal/Command Line for JavaScript development • JavaScript Language Fundamentals o Keywords and Reserved Words o Data Types in JavaScript (Primitive & Non-Primitive) o Variables (let, const, var) o Operators and Assignments o Flow Control: if, switch, loops o Functions and Arrow Functions o Best Practices in Language Fundamentals • Objects and Arrays o Introduction to Objects o Creating and Using Objects o Arrays and Array Methods 5 o Iterating Over Arrays (for, forEach, map, filter) o Object-Oriented Concepts in JavaScript (Prototypes, Inheritance) o Best Practices for Objects and Arrays • JavaScript Functions and Scope o Function Declarations and Expressions o Parameters and Arguments o Understanding Scope (Global, Local, Lexical Scope) o Closures and their Uses o The 'this' Keyword o Best Practices for Functions and Scope • Asynchronous JavaScript o Understanding Callbacks o Promises and Promise Chaining o Async/Await o Error Handling in Asynchronous Code o Event Loop and Non-blocking I/O o Best Practices in Asynchronous Programming • Error Handling in JavaScript o Introduction to Error Handling o try-catch-finally o Throwing Errors o Custom Errors o Best Practices for Error Handling • JavaScript Classes and Inheritance o Introduction to Classes o Constructors and Methods o Inheritance and the 'extends' keyword o Superclass and Subclass o Getters and Setters o Best Practices in Classes and Inheritance • Regular Expressions in JavaScript o Introduction to Regular Expressions o Basic Regular Expression Syntax o Using RegExp Objects o Validating Data with Regular Expressions o Best Practices for Regular Expressions • JavaScript for Testing Automation o Introduction to Testing Frameworks (Mocha, Jest, Jasmine) o Setting up and Running Tests with Mocha o Writing Unit Tests in JavaScript o Testing Asynchronous Code o Mocking and Stubbing o Best Practices for Testing o Types & type assertions, Creating custom object types, function types o Typescript OOPS - Classes, Interfaces, Constructor, etc o Asynchronous Programming in ES6 o Promise Constructor o Promise with Chain o Promise Race • Node js o Introduction to Node js 6 o Installation of Node js o Basics of Node js o First Application of node js o Node js NPM o Node js module o Node js Assertion module TypeScript & ES6 for V&V Automation Testing Program Duration: 7 days. Contents: • ES6 & Typescript o Var, Let and Const keyword o Arrow functions, default arguments o Template Strings, String methods o Object de-structuring o Spread and Rest operator o Typescript Fundamentals o Generics & Utility Types o Type Composition & Guards o Modules, Namespaces & Path Aliases o Decorators & Custom Error Handling o Type-safe Configuration, Fixtures & JSON Handling o Advanced Promise Patterns & Type-safe U
+
+
+I want to learn these the basics and solve these if the company gives me the coding test out of 3 I have complete 2 is mandatry. The company is Capgemini, and the platform is imocha.....
+
+
+both cobined the 3 questions they will give.
+
+Copilot said:
+If you're appearing for a Capgemini iMocha V&V Automation Testing coding test, you do not need to master the entire 14-day syllabus first. Your goal is:
+
+✅ Solve at least 2 out of 3 coding questions
+✅ Get comfortable with JavaScript, ES6, TypeScript, and basic Node.js
+✅ Practice the most commonly asked coding patterns
+
+What Capgemini Usually Tests
+For Automation Testing roles, coding questions are generally from:
+
+Easy
+Reverse a string
+Palindrome check
+Count vowels
+Find largest number
+Remove duplicates
+Array sum
+Factorial
+Fibonacci
+Medium
+Find missing number
+Frequency of characters
+Sort objects
+Array intersection
+Promise handling
+String compression
+Anagram check
+Flatten array
+JavaScript Specific
+Closures
+Hoisting
+let / const / var
+this keyword
+map/filter/reduce
+Promise and async-await
+1. Reverse a String
+
+
+
+
+JavaScript
+function reverseString(str) {
+    return str.split('').reverse().join('');
+}
+ 
+console.log(reverseString("hello"));
+Output:
+
+
+
+
+Plain Text
+olleh
+2. Palindrome Check
+
+
+
+
+JavaScript
+function isPalindrome(str) {
+    return str === str.split('').reverse().join('');
+}
+ 
+console.log(isPalindrome("madam"));
+Output:
+
+
+
+
+Plain Text
+true
+3. Count Vowels
+
+
+
+
+JavaScript
+function countVowels(str) {
+    let count = 0;
+ 
+    for(let ch of str.toLowerCase()) {
+        if("aeiou".includes(ch)) {
+            count++;
+        }
+    }
+ 
+    return count;
+}
+ 
+console.log(countVowels("Javascript"));
+Output:
+
+
+
+
+Plain Text
+3
+4. Largest Number in Array
+
+
+
+
+JavaScript
+function largest(arr) {
+    return Math.max(...arr);
+}
+ 
+console.log(largest([10,20,50,15]));
+Output:
+
+
+
+
+Plain Text
+50
+5. Remove Duplicates
+
+
+
+
+JavaScript
+function removeDuplicates(arr) {
+    return [...new Set(arr)];
+}
+ 
+console.log(removeDuplicates([1,2,2,3,3,4]));
+Output:
+
+
+
+
+Plain Text
+[1,2,3,4]
+6. Factorial
+
+
+
+
+JavaScript
+function factorial(n) {
+    if(n === 0 || n === 1)
+        return 1;
+ 
+    return n * factorial(n - 1);
+}
+ 
+console.log(factorial(5));
+Output:
+
+
+
+
+Plain Text
+120
+7. Fibonacci
+
+
+
+
+JavaScript
+function fibonacci(n) {
+    let a = 0;
+    let b = 1;
+ 
+    for(let i = 2; i <= n; i++) {
+        let temp = a + b;
+        a = b;
+        b = temp;
+    }
+ 
+    return n === 0 ? 0 : b;
+}
+8. Find Missing Number
+Input:
+
+
+
+
+
+JavaScript
+[1,2,3,5]
+Output:
+
+
+
+
+Plain Text
+4
+Solution:
+
+
+
+
+
+JavaScript
+function missingNumber(arr) {
+    let n = arr.length + 1;
+ 
+    let expected = (n * (n + 1)) / 2;
+ 
+    let actual = arr.reduce((a,b) => a+b, 0);
+ 
+    return expected - actual;
+}
+9. Character Frequency
+
+
+
+
+JavaScript
+function frequency(str) {
+ 
+    let map = {};
+ 
+    for(let ch of str) {
+        map[ch] = (map[ch] || 0) + 1;
+    }
+ 
+    return map;
+}
+ 
+console.log(frequency("hello"));
+Output:
+
+
+
+
+
+JavaScript
+{
+ h:1,
+ e:1,
+ l:2,
+ o:1
+}
+10. Anagram Check
+
+
+
+
+JavaScript
+function anagram(a,b) {
+ 
+    let str1 = a.split('').sort().join('');
+    let str2 = b.split('').sort().join('');
+ 
+    return str1 === str2;
+}
+ 
+console.log(anagram("listen","silent"));
+Output:
+
+
+
+
+Plain Text
+true
+Most Important JavaScript Concepts
+let vs const vs var
+
+
+
+
+JavaScript
+var a = 10;
+let b = 20;
+const c = 30;
+Interview Answer
+var
+
+Function scope
+Can redeclare
+let
+
+Block scope
+Cannot redeclare
+const
+
+Block scope
+Cannot reassign
+Arrow Function
+
+
+
+
+JavaScript
+const add = (a,b) => a+b;
+Normal Function:
+
+
+
+
+
+JavaScript
+function add(a,b){
+   return a+b;
+}
+Map
+
+
+
+
+JavaScript
+let arr=[1,2,3];
+ 
+let result=arr.map(x=>x*2);
+ 
+console.log(result);
+Output:
+
+
+
+
+Plain Text
+[2,4,6]
+Filter
+
+
+
+
+JavaScript
+let arr=[1,2,3,4,5];
+ 
+let even=arr.filter(x=>x%2===0);
+ 
+console.log(even);
+Output:
+
+
+
+
+Plain Text
+[2,4]
+Reduce
+
+
+
+
+JavaScript
+let arr=[1,2,3,4];
+ 
+let sum=arr.reduce((a,b)=>a+b,0);
+ 
+console.log(sum);
+Output:
+
+
+
+
+Plain Text
+10
+Promise Question (Very Important)
+
+
+
+
+JavaScript
+let promise = new Promise((resolve,reject)=>{
+   resolve("Success");
+});
+ 
+promise.then(result=>{
+   console.log(result);
+});
+Output:
+
+
+
+
+Plain Text
+Success
+Async Await
+
+
+
+
+JavaScript
+async function getData(){
+ 
+   return "Hello";
+}
+ 
+getData().then(console.log);
+Or
+
+
+
+
+
+JavaScript
+async function test() {
+ 
+   let result = await Promise.resolve("Done");
+ 
+   console.log(result);
+}
+ 
+test();
+TypeScript Basics
+Variable
+
+
+
+TypeScript
+let name:string = "Capgemini";
+let age:number = 23;
+Function
+
+
+
+TypeScript
+function add(a:number,b:number):number{
+    return a+b;
+}
+Interface
+
+
+
+TypeScript
+interface Employee{
+   id:number;
+   name:string;
+}
+Class
+
+
+
+TypeScript
+class Employee{
+ 
+    constructor(
+       public id:number,
+       public name:string
+    ){}
+}
+Node.js Basic Question
+Import Module
+
+
+
+
+
+JavaScript
+const fs = require('fs');
+Read File
+
+
+
+
+
+JavaScript
+fs.readFile('data.txt','utf8',(err,data)=>{
+   console.log(data);
+});
+7-Day Crash Plan
+Day 1
+Variables
+Data Types
+Operators
+Loops
+Functions
+Day 2
+Arrays
+Objects
+map
+filter
+reduce
+Day 3
+String Programs
+Palindrome
+Anagram
+Reverse
+Day 4
+Closures
+Scope
+var/let/const
+Hoisting
+Day 5
+Promise
+Async/Await
+Error Handling
+Day 6
+TypeScript Basics
+Interface
+Class
+Generics
+Day 7
+Solve 30 coding questions on iMocha/HackerRank style
+If only 3 coding questions come
+The most likely pattern is:
+
+Question 1 (Easy)
+Reverse string / Palindrome / Count Vowels
+
+Question 2 (Medium)
+Remove duplicates / Missing Number / Frequency count
+
+Question 3 (Medium-Hard)
+Anagram / Promise-based logic / Array transformation
+
+If you can confidently solve:
+
+Reverse String
+Palindrome
+Remove Duplicates
+Missing Number
+Frequency Count
+Anagram
+Array map/filter/reduce
+you have a very good chance of completing the required 2 out of 3 questions in a Capgemini V&V Automation Testing iMocha assessment.
+
+
+
+
+
+You said:
+return n === 0 ? 0 : b;
+
+
+
+
+explain this
+Copilot said:
+This line uses the ternary operator (a shorthand version of if-else).
+
+
+
+
+
+JavaScript
+return n === 0 ? 0 : b;
+Syntax of Ternary Operator
+
+
+
+
+JavaScript
+condition ? value_if_true : value_if_false;
+So your code means:
+
+
+
+
+
+JavaScript
+if (n === 0) {
+    return 0;
+} else {
+    return b;
+}
+Why is it used in the Fibonacci function?
+Consider the function:
+
+
+
+
+
+JavaScript
+function fibonacci(n) {
+    let a = 0;
+    let b = 1;
+ 
+    for(let i = 2; i <= n; i++) {
+        let temp = a + b;
+        a = b;
+        b = temp;
+    }
+ 
+    return n === 0 ? 0 : b;
+}
+The Fibonacci sequence is:
+
+
+
+
+Plain Text
+n = 0 → 0
+n = 1 → 1
+n = 2 → 1
+n = 3 → 2
+n = 4 → 3
+n = 5 → 5
+Example 1: n = 0
+Initial values:
+
+
+
+
+
+JavaScript
+a = 0
+b = 1
+The loop doesn't run because:
+
+
+
+
+
+JavaScript
+i = 2
+2 <= 0  // false
+Now:
+
+
+
+
+
+JavaScript
+return n === 0 ? 0 : b;
+becomes
+
+
+
+
+
+JavaScript
+return true ? 0 : 1;
+Result:
+
+
+
+
+
+JavaScript
+0
+✅ Correct Fibonacci value.
+
+Example 2: n = 5
+Loop execution:
+
+
+
+
+Plain Text
+a=0 b=1
+ 
+i=2 → a=1 b=1
+i=3 → a=1 b=2
+i=4 → a=2 b=3
+i=5 → a=3 b=5
+Now:
+
+
+
+
+
+JavaScript
+return n === 0 ? 0 : b;
+becomes
+
+
+
+
+
+JavaScript
+return false ? 0 : 5;
+Result:
+
+
+
+
+
+JavaScript
+5
+✅ Correct Fibonacci value.
+
+Even Cleaner Version
+Many developers write:
+
+
+
+
+
+JavaScript
+function fibonacci(n) {
+    if (n === 0) return 0;
+ 
+    let a = 0;
+    let b = 1;
+ 
+    for (let i = 2; i <= n; i++) {
+        let temp = a + b;
+        a = b;
+        b = temp;
+    }
+ 
+    return b;
+}
+This is easier to read in interviews.
+
+Interview Tip
+If asked:
+
+"What does condition ? value1 : value2 mean?"
+
+Answer:
+
+"It's the JavaScript ternary operator. If the condition is true, it returns the value before the colon (:); otherwise it returns the value after the colon. It's a shorthand for an if-else statement."
+
+Example:
+
+
+
+
+
+JavaScript
+let age = 20;
+ 
+let result = age >= 18 ? "Adult" : "Minor";
+ 
+console.log(result);
+Output:
+
+
+
+
+Plain Text
+Adult
+This type of question is very common in JavaScript and TypeScript interviews.
+
+
+
+
+
+You said:
+console.log(missingNumber([4,5,6,7,9]))
+
+Copilot said:
+With the missingNumber function shown earlier:
+
+
+
+
+
+JavaScript
+function missingNumber(arr) {
+    let n = arr.length + 1;
+ 
+    let expected = (n * (n + 1)) / 2;
+ 
+    let actual = arr.reduce((a,b) => a+b, 0);
+ 
+    return expected - actual;
+}
+Calling:
+
+
+
+
+
+JavaScript
+console.log(missingNumber([4,5,6,7,9]))
+will give an incorrect result.
+
+Why?
+That algorithm assumes the array contains numbers from 1 to n with exactly one missing value.
+
+Example:
+
+
+
+
+
+JavaScript
+[1,2,3,5]
+Here:
+
+
+
+
+
+JavaScript
+n = 5
+expected = 1+2+3+4+5 = 15
+actual = 11
+ 
+15 - 11 = 4
+✅ Works correctly.
+
+For your input:
+
+
+
+
+
+JavaScript
+[4,5,6,7,9]
+The function calculates:
+
+
+
+
+
+JavaScript
+n = 6
+ 
+expected = (6 * 7) / 2
+         = 21
+ 
+actual = 4+5+6+7+9
+       = 31
+ 
+return 21 - 31
+       = -10
+Output:
+
+
+
+
+Plain Text
+-10
+❌ Wrong, because the array does not start from 1.
+
+If you want to find the missing number in a consecutive sequence
+For:
+
+
+
+
+
+JavaScript
+[4,5,6,7,9]
+the missing number is:
+
+
+
+
+Plain Text
+8
+A better solution is:
+
+
+
+
+
+JavaScript
+function findMissing(arr) {
+ 
+    for(let i = 0; i < arr.length - 1; i++) {
+ 
+        if(arr[i + 1] !== arr[i] + 1) {
+            return arr[i] + 1;
+        }
+    }
+}
+ 
+console.log(findMissing([4,5,6,7,9]));
+Output:
+
+
+
+
+Plain Text
+8
+Interview Tip
+If you see:
+
+
+
+
+
+JavaScript
+expectedSum - actualSum
+always check whether the array is supposed to be:
+
+
+
+
+
+JavaScript
+1...n
+because that formula only works for sequences that start from 1. For arbitrary ranges like:
+
+
+
+
+
+JavaScript
+[101,102,104,105]
+you need a different approach.
+
+
+
+
+
+You said:
+
+JS, TS Practice Questions 5
+new update : 
+Copilot said:
+This is a very useful update. These are likely the practice questions closest to what you may see on iMocha from JS, TS Practice Questions 5.
+
+My assessment
+Out of these questions, the most probable coding test pattern is:
+
+JavaScript
+String/Array manipulation
+Regex validation
+Collection/Object logic
+TypeScript
+OOP concepts
+Inheritance
+Static members
+Encapsulation
+If Capgemini asks 3 questions, they are likely to choose:
+
+2 JavaScript questions
+1 TypeScript question
+or
+
+1 JavaScript
+2 TypeScript
+Highest Priority Questions
+You should master these first:
+
+JavaScript
+✅ Magical String
+✅ Consecutively Repeated Words
+✅ Password Validation
+✅ Filename Validation
+✅ Product Code Validation
+
+TypeScript
+✅ Inheritance Basics
+✅ Static Count Questions
+✅ Encapsulation Questions
+
+These alone can help you solve 2 out of 3 questions.
+
+Question 1: Magical String
+Input:
+
+
+
+
+Plain Text
+2 4 5 8 3
+Output:
+
+
+
+
+Plain Text
+11010
+Reason:
+
+
+
+
+Plain Text
+2 -> double 4 exists -> 1
+4 -> double 8 exists -> 1
+5 -> double 10 not exists -> 0
+8 -> double 16 not exists -> 0
+3 -> double 6 not exists -> 0
+Actually based on the sample, we check each element.
+
+Solution
+
+
+
+
+JavaScript
+function magicalString(arr) {
+    const set = new Set(arr);
+ 
+    return arr
+        .map(num => set.has(num * 2) ? '1' : '0')
+        .join('');
+}
+ 
+console.log(magicalString([2,4,5,8,3]));
+Question 2: Consecutively Repeated Words
+Input
+
+
+
+
+Plain Text
+Please please help me me quickly Quickly
+Output
+
+
+
+
+Plain Text
+Please me Quickly
+Logic
+Compare current word with previous word ignoring case.
+
+
+
+
+
+JavaScript
+function findRepeated(sentence) {
+ 
+    let words = sentence.split(" ");
+ 
+    let result = [];
+ 
+    for(let i=1;i<words.length;i++){
+ 
+        if(words[i].toLowerCase() === words[i-1].toLowerCase()){
+ 
+            if(!result.includes(words[i-1]))
+                result.push(words[i-1]);
+        }
+    }
+ 
+    return result.join(" ");
+}
+
+Show more lines
+Question 3: Sort by Last Character
+Input
+
+
+
+
+Plain Text
+alex ryan mona chris
+Last chars:
+
+
+
+
+Plain Text
+alex -> x
+ryan -> n
+mona -> a
+chris -> s
+Sorted:
+
+
+
+
+Plain Text
+mona alex ryan chris
+Solution
+
+
+
+
+JavaScript
+function sortByLastChar(arr){
+ 
+    return arr.sort(
+      (a,b)=>
+      a[a.length-1].localeCompare(
+      b[b.length-1]
+      )
+    );
+}
+Question 4: Replace Every Kth Word
+Input
+
+
+
+
+Plain Text
+k=2
+ 
+Coding challenges are amazing to solve
+Output
+
+
+
+
+Plain Text
+Coding 10 are 7 to 5
+Solution
+
+
+
+
+JavaScript
+function replaceKthWord(k,sentence){
+ 
+    let words = sentence.split(" ");
+ 
+    return words.map((word,index)=>{
+ 
+        return ((index+1)%k===0)
+            ? word.length.toString()
+            : word;
+ 
+    }).join(" ");
+}
+Question 5: Remove Spam Words
+Remove words having 3 or more consecutive repeated letters.
+
+Regex:
+
+
+
+
+
+JavaScript
+/(.)\1{2,}/
+Examples:
+
+
+
+
+Plain Text
+Sooo
+cooool
+yesss
+Solution
+
+
+
+
+JavaScript
+function cleanWords(sentence){
+ 
+    return sentence
+        .split(" ")
+        .filter(word=> !/(.)\1{2,}/i.test(word))
+        .join(" ");
+}
+Password Validation (Very Important)
+This kind of Regex question appears frequently.
+
+Checks
+
+
+
+
+JavaScript
+/[A-Z]/     // uppercase
+ 
+/\d/        // digit
+ 
+/[!@#$%^&*]/ // special char
+Complete
+
+
+
+
+JavaScript
+function validate(password){
+ 
+    if(password.length < 8)
+        return "Password too short";
+ 
+    if(!/[A-Z]/.test(password))
+        return "Must contain an uppercase letter";
+ 
+    if(!/\d/.test(password))
+        return "Must contain a digit";
+ 
+    if(!/[!@#$%^&*]/.test(password))
+        return "Must contain a special character";
+ 
+    if(/\s/.test(password))
+        return "Spaces not allowed";
+ 
+    return "Valid password";
+}
+
+Show more lines
+Filename Validation
+Sample:
+
+
+
+
+Plain Text
+123report.txt
+Output:
+
+
+
+
+Plain Text
+Filename must not start with a digit
+Regex:
+
+
+
+
+
+JavaScript
+/^[A-Za-z][A-Za-z0-9_-]*\.(txt|csv)$/
+Product Code Validation
+Valid:
+
+
+
+
+Plain Text
+AB1234
+AB1234-NY
+Regex:
+
+
+
+
+
+JavaScript
+/^[A-Z]{2}\d{4}(-[A-Z]{2})?$/
+Explanation:
+
+
+
+
+Plain Text
+[A-Z]{2}  -> 2 capitals
+\d{4}     -> 4 digits
+()?       -> optional
+TypeScript Question: Inheritance
+
+
+
+TypeScript
+class Animal{
+    getType():string{
+        return "Animal";
+    }
+}
+ 
+class Lion extends Animal{
+    getType():string{
+        return "Lion";
+    }
+}
+TypeScript Question: Static Count
+
+
+
+TypeScript
+class Car{
+ 
+    static count:number = 0;
+ 
+    constructor(){
+        Car.count++;
+    }
+ 
+    static getCount(){
+        return Car.count;
+    }
+}
+Interview Tip:
+
+
+
+
+TypeScript
+static
+belongs to the class, not an object.
+
+TypeScript Question: Encapsulation
+
+
+
+TypeScript
+class Wallet{
+ 
+    private amount:number = 0;
+ 
+    addMoney(x:number){
+        if(x>0)
+            this.amount+=x;
+    }
+ 
+    spendMoney(x:number){
+        if(x>0 && x<=this.amount)
+            this.amount-=x;
+    }
+ 
+    getAmount(){
+        return this.amount;
+    }
+}
+
+Show more lines
+What I would memorize before the test
+Arrays
+
+
+
+
+JavaScript
+map()
+filter()
+reduce()
+sort()
+forEach()
+includes()
+Strings
+
+
+
+
+JavaScript
+split()
+join()
+substring()
+replace()
+toLowerCase()
+Regex
+
+
+
+
+JavaScript
+.test()
+ 
+[A-Z]
+[a-z]
+\d
+\s
+*
++
+?
+{n}
+TypeScript
+
+
+
+TypeScript
+class
+extends
+constructor
+private
+public
+static
+interface
+Node.js
+
+
+
+
+JavaScript
+require()
+module.exports
+fs.readFile()
+If these exact practice questions are from your preparation material, I'd focus on Questions 1, 2, 5, 6, 7, 8 (JavaScript) and 1, 2, 3, 6 (TypeScript) first. Those are the most likely ones to appear in an iMocha assessment and are enough to reach the "solve 2 out of 3 questions" target.
+
+
+
+
+
+Sources
+You said:
+so, what do you think what might come for the test most likely from your inteligence and know things, and what you have sent me earlier. What what I have be prepared. I don't wnat to fail.
+Copilot said:
+Honestly? Based on:
+
+The syllabus you shared
+The practice questions document
+Typical iMocha assessments for automation/V&V roles
+The fact that they require only 2 out of 3 coding questions
+I would not spend equal time on every topic.
+
+My Prediction (Most Likely)
+Question 1 (80% probability)
+String/Array manipulation
+
+Examples:
+
+Reverse string
+Palindrome
+Remove duplicates
+Find repeated words
+Sort strings by last character
+Replace every K-th word
+Frequency count
+Find missing number
+From your document, these correspond closely to Questions 1-5 in JavaScript.
+
+Question 2 (70% probability)
+Regex validation
+
+Examples:
+
+Password validator
+Filename validator
+Product code validator
+Email validation
+Phone number validation
+Your practice sheet contains three regex problems. That is a strong hint somebody expects regex questions.
+
+Know:
+
+
+
+
+
+JavaScript
+.test()
+
+
+
+
+JavaScript
+[A-Z]
+[a-z]
+\d
+\s
++
+*
+?
+{n}
+Question 3 (60% probability)
+TypeScript OOP
+
+Examples:
+
+Class
+Inheritance
+Static count
+Encapsulation
+Exactly what appears in the TypeScript section of your practice sheet.
+
+Lower Probability
+These are in the syllabus but less likely for a timed coding question:
+
+Node.js
+
+
+
+
+JavaScript
+require()
+fs.readFile()
+module.exports
+You may get MCQs.
+
+I would be surprised if one of the 3 coding questions is a full Node.js implementation.
+
+Promises / Async Await
+Know them.
+
+But these frequently appear as:
+
+MCQ
+Output prediction
+rather than a full coding round.
+
+Example:
+
+
+
+
+
+JavaScript
+Promise.resolve("Hello")
+  .then(console.log);
+or
+
+
+
+
+
+JavaScript
+async function test() {
+  let x = await Promise.resolve(10);
+  console.log(x);
+}
+If I Were You
+I would focus ONLY on these topics for the next few days.
+
+Tier 1 (Must Know)
+Learn these until you can solve them without help.
+
+Strings
+
+
+
+
+JavaScript
+reverse
+palindrome
+anagram
+count vowels
+frequency count
+Arrays
+
+
+
+
+JavaScript
+remove duplicates
+sum
+largest element
+missing number
+map
+filter
+reduce
+sort
+Regex
+
+
+
+
+JavaScript
+.test()
+ 
+[A-Z]
+[a-z]
+\d
+\s
+ 
++
+*
+?
+TypeScript
+
+
+
+TypeScript
+class
+constructor
+extends
+super
+private
+public
+static
+interface
+Tier 2 (Nice To Have)
+JavaScript Concepts
+
+
+
+
+JavaScript
+var
+let
+const
+
+
+
+
+JavaScript
+this
+
+
+
+
+JavaScript
+closure
+
+
+
+
+JavaScript
+hoisting
+Very common as MCQs.
+
+Async JavaScript
+
+
+
+
+JavaScript
+callback
+promise
+async/await
+What I Would Ignore For Now
+Don't spend hours on:
+
+
+
+
+Plain Text
+Decorators
+Namespaces
+Path Aliases
+Advanced Generics
+Advanced Promise Patterns
+Custom Type Utilities
+Complex Node Modules
+Those are usually not asked in an entry/mid-level assessment where the goal is to complete 2 out of 3 coding questions.
+
+If The Test Were Tomorrow
+These are the 15 questions I'd practice:
+
+Reverse String
+Palindrome
+Count Vowels
+Factorial
+Fibonacci
+Remove Duplicates
+Missing Number
+Frequency Count
+Anagram
+Find Consecutive Repeated Words
+Sort By Last Character
+Password Validation Regex
+Filename Validation Regex
+TypeScript Inheritance
+TypeScript Static Counter
+My Personal Prediction
+If I had to bet on the exact style of the 3 questions:
+
+Q1
+A string/array problem
+
+Like:
+
+
+
+
+Plain Text
+Repeated words
+Remove duplicates
+Sort strings
+Q2
+Regex validator
+
+Like:
+
+
+
+
+Plain Text
+Password
+Filename
+Product code
+Q3
+TypeScript OOP
+
+Like:
+
+
+
+
+Plain Text
+Inheritance
+Static counter
+Encapsulation
+If you become comfortable with those 15 topics, I'd expect you to be able to solve 2 out of the 3 questions, which is exactly your target.
+
+Most importantly: Don't panic because of the huge syllabus. The syllabus is much larger than what typically appears in a 60-90 minute coding assessment. Focus on strings, arrays, regex, and basic TypeScript OOP first. Those give you the highest return for the effort.
+
+
+
+
+
+Sources
+You said:
+so there will be no MCQ's only 3 coding question 
+all 3 - 100 %
+2 must for 60%
+1 gone case - fail
+Copilot said:
+If you know for a fact that your Capgemini iMocha test has:
+
+✅ Only 3 coding questions
+✅ No MCQs
+✅ Need 2/3 to clear (~60%)
+✅ 1 solved only = fail
+Then your preparation strategy becomes much simpler.
+
+My honest assessment
+Based on the syllabus and the practice sheet you shared, I would expect the difficulty to be:
+
+Question 1: Easy
+Question 2: Medium
+Question 3: Medium to Hard
+The company is unlikely to give 3 very hard DSA questions because this is a V&V/Automation Testing track, not a pure Software Development Engineer hiring round. The practice sheet itself heavily focuses on:
+
+String manipulation
+Arrays
+Regex
+Basic OOP in TypeScript
+Static variables
+Inheritance
+Encapsulation
+rather than trees, graphs, dynamic programming, etc.
+
+If I Were Sitting This Test
+I'd concentrate on these topics until I can solve them without looking at notes.
+
+Strings
+
+
+
+
+JavaScript
+Reverse String
+Palindrome
+Anagram
+Character Frequency
+Count Vowels
+Repeated Words
+Arrays
+
+
+
+
+JavaScript
+Remove Duplicates
+Largest Number
+Missing Number
+Sort
+Map
+Filter
+Reduce
+Regex
+
+
+
+
+JavaScript
+Password Validation
+Filename Validation
+Product Code Validation
+These are directly reflected in your practice questions.
+
+TypeScript
+
+
+
+TypeScript
+class
+constructor
+extends
+private
+static
+interface
+Plus:
+
+
+
+
+TypeScript
+Inheritance
+Static Counter
+Encapsulation
+which appear repeatedly in the practice material.
+
+What Would Make Me Nervous?
+If you tell me:
+
+"I don't know regex"
+
+or
+
+"I don't know classes/inheritance"
+
+Then yes, I'd be concerned.
+
+Because one of the three questions could easily be:
+
+
+
+
+Plain Text
+Validate Product Code
+or
+
+
+
+
+Plain Text
+Create Vehicle/Animal hierarchy
+and those become almost free marks if you've practiced them.
+
+My Probability Estimate
+If you've mastered the topics above:
+
+Outcome	Probability
+0/3	Very Low
+1/3	Low
+2/3	High
+3/3	Good Chance
+What You Should Do Now
+For the next few days:
+
+Solve all 8 JavaScript questions from the sheet yourself.
+Solve all 8 TypeScript questions yourself.
+Repeat them again without notes.
+Learn these array methods:
+
+
+
+
+JavaScript
+map
+filter
+reduce
+sort
+includes
+Learn these regex patterns:
+
+
+
+
+JavaScript
+[A-Z]
+[a-z]
+\d
+\s
++
+*
+?
+{n}
+If you can code those practice questions from memory, I'd be much more confident about your chances of getting 2 out of 3 than trying to cover the entire syllabus.
+
+Most importantly: don't think "I need to learn everything in the syllabus." Think"I need two solvable questions." That's a much smaller and more achievable goal. 💪
+
+
+
+
+
+
+Sources
+
+
+Message Copilot
+
+
+AI-generated content may be incorrect
